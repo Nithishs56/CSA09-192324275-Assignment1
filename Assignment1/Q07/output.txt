@@ -1,0 +1,6 @@
+W -> 3
+A -> 2
+E -> 0
+CLINIC
+TELE
+Same identity=true

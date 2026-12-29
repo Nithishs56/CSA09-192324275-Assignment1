@@ -1,0 +1,7 @@
+invalid age
+invalid age
+blank ID
+negative fee
+slot conflict
+duplicate ID
+registered=1 served=0 waiting=1 billed=INR 0

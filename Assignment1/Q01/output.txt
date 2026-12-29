@@ -1,0 +1,2 @@
+Token 1 for W1
+registered=1 served=0 waiting=1 billed=INR 0

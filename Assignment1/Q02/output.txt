@@ -1,0 +1,2 @@
+D1 slots=2 queue capacity=7
+D2 slots=1 queue capacity=6

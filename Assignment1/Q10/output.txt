@@ -1,0 +1,18 @@
+W1 token=1
+S1 token=2
+A1 CLINIC 2026-12-22T09:00
+T1 TELE 2026-12-22T09:30
+T2 No slot
+E1 token=5
+W2 token=6
+W3 invalid age
+E1 INR 500.00
+S1 INR 500.00
+W2 INR 500.00
+A1 INR 500.00
+T1 INR 250.00
+W1 INR 500.00
+registered=6 served=6 waiting=0 billed=INR 2750.00
+Empty queue=true
+Standard=500.00
+Rounded=50.00

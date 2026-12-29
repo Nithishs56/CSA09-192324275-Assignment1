@@ -1,0 +1,3 @@
+WalkInPatient age=59 priority=3
+AppointmentPatient age=60 priority=1
+EmergencyPatient age=20 priority=0

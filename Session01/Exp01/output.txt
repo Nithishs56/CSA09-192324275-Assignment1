@@ -1,0 +1,5 @@
+One Two Three
+Zero
+Zero Zero Seven
+Minus One Zero Five
+Invalid number
